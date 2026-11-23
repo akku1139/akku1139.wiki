@@ -1,0 +1,159 @@
+Not [[:Category:MediaTek|MediaTek]] or [[:Category:ChromeOS|Chromebook]] fan.
+
+{{Userbox container|
+{{User Website|akku1139.github.io}}
+{{User Blog|akku1139.github.io/blog/}}
+{{User GitLab|akkun11}}
+{{User GitLab|akku|gitlab.postmarketos.org}}
+{{User GitHub|akku1139}}
+{{User Matrix|@akku1139:matrix.org}}
+{{User Matrix|@akku:matrix.fedibird.com}}
+{{User Fediverse|@akku|misskey.04.si}}
+{{Template:User XDA|akku1139.12915413}}
+{{User_main_device|Blackview Tab 15 Pro}}
+{{User ports|0.01}}
+{{User mainline attempts}}
+}}
+
+== Owns devices ==
+{{Owns device|NEC_LifeTouch_L_(nec-lifetouchl)|TLX5W/1A, hard bricked}}
+{{Owns device|Lenovo YOGA Tablet 8/10 (lenovo-blade)|Wi-Fi variant (B8000-F), [https://github.com/TeamYogaBlade2/ mainlining]}}
+{{Owns device|Huawei_MediaPad_T5_(huawei-agassi2)|Wi-Fi 2GB/16GB (AGS2-W09), stock Android 8.0.0.371(OCEC635), temproot exploit}}
+{{Owns device|Kyocera_KC-T302DT|stock Android}}
+{{Owns device|Google_Chromebooks_with_x64_CPU_(google-x64cros)|Acer Chromebook Spin 511 (R753T-A14N) (magolor, dedede) (ChromeOS)}}
+{{Owns device|Google_Chromebooks_with_x64_CPU_(google-x64cros)|Acer Chromebook Spin 511 (R753T-A14N) (magolor, dedede) (Arch Linux, MrChromebox EDK2)}}
+{{Owns device|Blackview Tab 15 Pro (blackview-tab15pro)|stock Android, Bootloader unlocked + Magisk, [https://github.com/akku1139/linux/pull/5 mainlining]}}
+{{Owns device|ZTE MO-01K|docomo, stock Android}}
+{{Owns device|Amazon_Echo_Show_5_(amazon-checkers)|Unlocked with [https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-1st-gen-2019-checkers.4762900/ amonet], running [https://xdaforums.com/t/rom-unofficial-11-checkers-lineageos-18-1-for-the-amazon-echo-show-5-2019.4763475/ LineageOS 18.1], [https://github.com/akku1139/linux/pull/6 mainlining?]}}
+{{Owns device|ASUS Chromebook CM30 Detachable (CM3001) (google-starmie)|CM3001DM2A-R70006, starmie-rev3, 8GB/128GB (note: use <code>futility flash --wp-disable</code> insted of <code>flashrom --wp-disable</code>), Nura edge, broken keyboard/touchpad}}
+{{Owns device|SHARP AQUOS sense SH-01K docomo|stock Android}}
+{{My devices}}
+
+== TODOs ==
+
+=== Develop ===
+
+* Mainline MediaTek MT6589 (MT8125/MT8389)
+* Unlock the bootloader of Huawei MediaPad T5 with PotatoNV
+* Mainline HiSilicon Kirin 659 (Hi6250)
+* Blackview Tab 15 Pro Nura porting
+* Unbrick NEC Lifetouch L?
+* Reverse engineer PowerVR SGX 544 (MT6589)
+* MediaTek violates GPL in MT6589 kernel source code
+* Buy Helio G99/G100 tablet/phone
+* [[Zhihe_series_LTE_dongles_(generic-zhihe)#Some_common_recommendations|Let's use compressed Btrfs as rootfs]]
+* Install Vulkan driver by default?
+* postmarketos-ui-waydroid
+* Chromebook power manager daemon
+* port CVE-2026-43499 to MediaPad T5
+
+=== Wiki ===
+
+* Fix broken links: [[Special:WantedPages]]
+* MediaTek MT65xx downstream guide
+* Create "Mainlining" or "Development guide" category ([[MSM8916_Mainlining]]), and Templage:Subpages_of
+* Update [[Template:Get device category]] daily (@knuxify, give me a bot account or process it on the pmaports ci)
+* process [[Template:DisplayNewlines]] recursively
+* I think [[Template:Owns device]] should use FULLPAGENAME
+* generate [[Template:Infobox device/kp]] automatically
+* add Cargo table for [[Template:Subpage_of]]?
+* detect kernelpackage from devicepackage or genericdevice
+* use codename for genericdevice of Infobox_device
+* detect category failed: [[Vivo Y28L (vivo-pd1403l)]]
+* add category to [[Wallpapers]]
+* [[Template:Infobox device/kp]] archived support
+
+=== Ideas ===
+
+* Nura GSI ROM ([https://gitlab.postmarketos.org/postmarketOS/pmaports/-/work_items/716 pmaports])
+* Nura prebuilt GKI ROM
+
+== Useful? links ==
+
+* [[Special:CargoTables]]
+* [https://wiki.nura.eco/wiki/Special:AllPages?from=&to=&namespace=10 All Templates]
+* [[User:Knuxify/Huawei codenames|Huawei codenames]]
+* [[Renamed Devices]]
+* [[Pages needing deletion]]
+* [[Special:UncategorizedPages]]
+* [[Special:Statistics]]
+* [[User:Yann/TODO]]
+* [[:Category:Dogfooding]]
+
+=== Bookmarks ===
+
+* [[3D Acceleration]]
+* [[MediaTek MT6589]]
+* [[MediaTek Glossary]]
+* [[Duranium (Immutable postmarketOS)]]
+* [[:Category:Joke_pages]]
+* [[:Category:Pages with out-of-tree packages]]
+* [[:Category:Deprecated]]
+* [[Help:Device_page/Template]]
+* https://wiki.alpinelinux.org/wiki/APKBUILD_Reference#pkgver
+* [[User:Pomoke#How_to_install_postmarketOS_to_Chromebook_Internal_Storage]]
+* [[Daily_driving]]
+
+=== Device list with features ===
+* [[Devices|main, community]]
+* [[User:Knuxify/Community_device_table_with_SOCs|community]]
+* [[User:Akku/devices_in_testing|testing]]
+* [[User:Akku/devices_in_downstream|downstream]]
+* [[User:Akku/devices_with_no_category|no category]]
+* [[User:Akku/devices in archived|archived]]
+
+=== SoCs ===
+* [[User:Akku/All SoCs|All SoCs]]
+* [[User:Akku/Packaged SoCs|Packaged SoCs]]
+* [[User:Akku/Packaged_and_Mainline_SoCs|Packaged and Mainline SoCs]]
+* [[Mainline_SoCs]]
+* [[:Category:Socs]]
+
+=== Favorite Templates ===
+* [[Template:TitleParser]]
+* [[Template:FirstNonEmpty]]
+* [[Template:Infobox device/Chipset to CPU]]
+* [[Template:Infobox device/Chipset to GPU]]
+* [[Template:DisplayNewlines]]
+
+=== Templates created or modified by me ===
+* [[Template:Infobox device]]
+* [[Template:Infobox device/Chipset to SoC]]
+* [[Template:Infobox device/Chipset to CPU]]
+* [[Template:Infobox device/Chipset to GPU]]
+* [[Template:Infobox device/kp]]
+* [[Template:Infobox_device/dp]]
+* [[Template:Infobox device/category]]
+* [[Template:Infobox_device/ifMainline]]
+* [[Template:Infobox device/kv]]
+* [[Template:Infobox soc]]
+* [[Template:Infobox soc/kp finder]]
+* [[Template:TitleParser]]
+* [[Template:GetSingleValue]]
+* [[Template:FirstNonEmpty]]
+* [[Template:Devicepkg source]]
+* [[Template:Devicepkg source/core]]
+* [[Template:Get device category]]
+* [[Template:Kernel package]]
+* [[Template:Firmware package]]
+* [[Template:Device package]]
+* [[Template:U-Boot package]]
+* [[Template:Owns device]]
+* [[Template:Owns device/alias]]
+* [[Template:Moved to docs]]
+* [[Template:Infobox interface]]
+
+=== Redirects ===
+* [[Special:ListRedirects|All redirects]]
+* [[Special:DoubleRedirects|Double redirects]]
+* [https://wiki.nura.eco/wiki/Special:AllPages?from=&to=&namespace=0&hideredirects=1 All non-redirect pages]
+
+=== Fixme pages ===
+* [[SQFMI Beepy (sqfmi-beepy)]]
+* [[Samsung Galaxy Grand Prime (samsung-fortuna)]]
+* [[MacBook Air (13-inch, Early 2015/2017) (1.0)]]
+* [[Qualcomm Snapdragon XR2 (SM8650)]]
+* [[Xiaomi Amazfit]]
+
+== Subpages ==
+{{Special:PrefixIndex/User:Akku/}}
